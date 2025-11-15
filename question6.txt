@@ -1,0 +1,3 @@
+the variable 1value is initialised with a number
+the variable avg-rate has a special character '-'
+
