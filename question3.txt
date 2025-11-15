@@ -1,0 +1,1 @@
+If #include <stdio.h> is removed, the compilation stage fails because printf() has no known prototype, producing an error like “implicit declaration of function ‘printf’”, and if it continues, the linker may then give “undefined reference to ‘printf’.”
