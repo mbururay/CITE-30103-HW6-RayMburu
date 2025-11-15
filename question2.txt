@@ -1,0 +1,30 @@
+Stages from C source code to execution
+1. Preprocessing
+
+Expands #include, #define, and conditional macros.
+Output: preprocessed source (.i).
+Example error: missing header file.
+
+2. Compilation
+
+Converts preprocessed C code into assembly; checks syntax and types.
+Output: assembly file (.s).
+Example error: syntax/type error.
+
+3. Assembly
+
+Converts assembly into machine code.
+Output: object file (.o)
+Example error: invalid assembly instruction.
+
+4. Linking
+
+Combines object files and libraries; resolves function references.
+Output: executable (a.out or named program).
+Example error: undefined reference.
+
+5. Loading
+
+OS loads the executable into memory and starts execution.
+Output: running process.
+Example error: missing shared library at runtime.
